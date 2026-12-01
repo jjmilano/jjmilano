@@ -15,6 +15,8 @@ them. Buenos Aires, remote.
 
 **Repositories**
 
+- [Farol](https://github.com/jjmilano/farol): display brightness, contrast and Bluetooth
+  battery in one native window. Rust, no telemetry, no account.
 - [Domador](https://github.com/jjmilano/domador): process and power management for Windows. Rust,
   native UI, local API, no telemetry.
 - [Mundo Momoi](https://github.com/jjmilano/mundo-momoi-tower-defense): a Godot defence game I
